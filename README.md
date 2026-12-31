@@ -1,6 +1,6 @@
 # Did network models predict the 2026 Strait of Hormuz closure?
 
-Code and derived data for a COMP0123 (Complex Networks and Online Social Networks) coursework project.
+Code and derived data for the coursework project for COMP0123 (Complex Networks).
 A weighted port-to-port freight network (1,039 ports, 20,054 links) is reconstructed from a published
 global port model, every link crossing the Strait of Hormuz is removed, and each port's predicted change
 in traffic is compared with the change observed in 2026.
