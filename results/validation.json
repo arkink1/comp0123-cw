@@ -1,0 +1,28 @@
+{
+ "n_ports": 1374,
+ "model_t~s_portcalls": {
+  "n": 1367,
+  "spearman": 0.725041421008065,
+  "pearson_log": 0.6798324984290967
+ },
+ "model_t~obs_t": {
+  "n": 1360,
+  "spearman": 0.8035635323561231,
+  "pearson_log": 0.7582962881239884
+ },
+ "model_energy_t~s_portcalls_tanker": {
+  "n": 1220,
+  "spearman": 0.6087185265979882,
+  "pearson_log": 0.5566655041785192
+ },
+ "model_energy_t~obs_tanker_t": {
+  "n": 1189,
+  "spearman": 0.6550270356009386,
+  "pearson_log": 0.6096358347022668
+ },
+ "verschuur_throughput~obs_t": {
+  "n": 1360,
+  "spearman": 0.8067386593780916,
+  "pearson_log": 0.7583078880795715
+ }
+}

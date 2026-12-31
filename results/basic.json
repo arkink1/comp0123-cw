@@ -1,0 +1,138 @@
+{
+ "N": 1039,
+ "L": 20054,
+ "density": 0.0371893086764545,
+ "kmean": 38.60250240615977,
+ "kmax": 715,
+ "smean": 26789442.195961867,
+ "gc_N": 1035,
+ "ncomp": 3,
+ "aspl": 2.269525972023659,
+ "diam": 5,
+ "C": 0.640058429352139,
+ "C_w": 0.640058429352139,
+ "r": -0.2648783570382252,
+ "ER": {
+  "C": [
+   0.03717936395378997,
+   0.0002857665503469706
+  ],
+  "r": [
+   0.0012402873672696473,
+   0.006572638055632925
+  ],
+  "aspl": [
+   2.1919049182091124,
+   0.000468412110187718
+  ]
+ },
+ "rewired_r": -0.24897541334899345,
+ "rewired_C": 0.4357357635609442,
+ "louvain_n": 7,
+ "louvain_Q": 0.4311740038690551,
+ "gulf_ports_in_backbone": 25,
+ "gulf_comm_size": 299,
+ "gulf_in_that_comm": 21,
+ "gulf_comm_top": [
+  "Singapore_Singapore",
+  "Shanghai_China",
+  "Ju Aymah LPG Terminal_Saudi Arabia",
+  "Port Klang_Malaysia",
+  "Mina Jabal Ali_United Arab Emirates",
+  "Ningbo_China",
+  "Kao Hsiung_Taiwan",
+  "Hong Kong_Hong Kong",
+  "Jabal Az Zannah-Ruways_United Arab Emirates",
+  "Jiddah_Saudi Arabia",
+  "Shekou_China",
+  "Ulsan_South Korea"
+ ],
+ "top20": [
+  [
+   "Singapore_Singapore",
+   715
+  ],
+  [
+   "Pusan_South Korea",
+   510
+  ],
+  [
+   "Shanghai_China",
+   446
+  ],
+  [
+   "Algeciras_Spain",
+   398
+  ],
+  [
+   "Rotterdam_Netherlands",
+   391
+  ],
+  [
+   "Antwerp_Belgium",
+   374
+  ],
+  [
+   "Port Klang_Malaysia",
+   338
+  ],
+  [
+   "Valencia_Spain",
+   328
+  ],
+  [
+   "Piraievs_Greece",
+   313
+  ],
+  [
+   "Port of Le Havre_France",
+   303
+  ],
+  [
+   "Qingdao Gang_China",
+   301
+  ],
+  [
+   "Yokohama Ko_Japan",
+   296
+  ],
+  [
+   "Marsaxlokk_Malta",
+   294
+  ],
+  [
+   "Istanbul_Turkey",
+   287
+  ],
+  [
+   "Manzanillo_Panama",
+   275
+  ],
+  [
+   "New York-New Jersey_U.S.A.",
+   264
+  ],
+  [
+   "Hong Kong_Hong Kong",
+   262
+  ],
+  [
+   "Ningbo_China",
+   260
+  ],
+  [
+   "Mina Jabal Ali_United Arab Emirates",
+   256
+  ],
+  [
+   "Ulsan_South Korea",
+   242
+  ]
+ ],
+ "top20_density": 0.9315789473684211,
+ "top20_gulf": [
+  "Mina Jabal Ali_United Arab Emirates"
+ ],
+ "linklen_median": 3502.7640774512365,
+ "pairdist_median": 8546.299366438676
+}
