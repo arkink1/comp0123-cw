@@ -30,9 +30,11 @@ The scripts expect the unzipped Mendeley folder and a work directory; edit `D` a
 8. `nulls_placebo.py`: placebo closures; `nulls_rewire2.py`, `nulls_rewire2b.py`: degree-preserving and rich-club-preserving rewiring; `nulls_rewire_len3.py`: length-preserving rewiring (`nulls_rewire.py` is an earlier, under-mixed run kept for the record)
 9. `robust.py`: time windows and placebo year; `vt.py`: chokepoint routing
 10. `ukraine.py`: replication on the 2022 closure of Ukraine's ports
-11. `fig_network.py`, `figs.py`, `figs2.py`: figures
+11. `pw_pull_vol24.py`, `extra2.py`, `pretrend_tonnes.py`: previous-year trend control, energy-layer predictors, scenario by model, country-clustered tests, degree-distribution tail
+12. `nulls_rewire_100.py MODE` (MODE = deg, rc or len): 100 rewired networks per null model, with link overlap; supersedes the smaller runs in step 8
+13. `fig_network.py`, `figs3.py`: final figures (`figs.py` and `figs2.py` are earlier versions)
 
 ## Key result files
-`scores_v2.csv` (main table), `partial.csv`, `validation.json`, `threshold_backbone.csv`, `nulls_i.json`,
+`scores_v2.csv` (main table), `partial.csv`, `pretrend.csv`, `scenario_model.csv`, `country_cluster.csv`, `rewire100_summary.json`, `validation.json`, `threshold_backbone.csv`, `nulls_i.json`,
 `null_random_regions.csv`, `rewire_summary.json`, `robustness.csv`, `threshold_sensitivity.csv`,
 `vulnerability_transfer.csv`, `ukraine_scores.csv`.

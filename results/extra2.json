@@ -1,0 +1,17 @@
+{
+ "degree_tail": {
+  "kmin": 50,
+  "alpha": 2.566442317099235,
+  "ks": 0.052999894404023584,
+  "n": 258
+ },
+ "lnk_mean": 2.7038467085047455,
+ "lnk_sd": 1.5052021878906323,
+ "median_k": 17.0,
+ "share_k_le_10": 0.40230991337824834,
+ "spearman_degree_throughput": NaN,
+ "spearman_degree_strength": 0.9802860247505646,
+ "top10_strength_share": 0.2574710642106387,
+ "top10pct_strength_share": 0.6749545736703082,
+ "gulf_median_calls_change": -1.1213495572847796
+}
