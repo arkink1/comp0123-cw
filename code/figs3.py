@@ -15,7 +15,7 @@ def save(fig,name): fig.savefig(f'{FD}/{name}.pdf'); fig.savefig(f'{FD}/{name}.p
 # basic properties
 deg=pd.read_csv(f'{W}/out/degree.csv').deg.values; knn=pd.read_csv(f'{W}/out/knn.csv'); rc=pd.read_csv(f'{W}/out/richclub.csv')
 E=nx.gnm_random_graph(bas['N'],bas['L'],seed=1); de=np.array([d for _,d in E.degree()])
-fig,ax=plt.subplots(1,3,figsize=(WD,2.55))
+fig,ax=plt.subplots(1,3,figsize=(WD,2.4))
 for d,c,l in ((deg,B1,'port network'),(de,GR,'ER graph')):
     k=np.sort(d); cc=1-np.arange(len(k))/len(k); ax[0].loglog(k,cc,color=c,lw=2,label=l)
 ax[0].set_xlabel('degree $k$'); ax[0].set_ylabel('$P(K \\geq k)$'); ax[0].legend(loc='lower left',handlelength=1.2)
@@ -33,7 +33,7 @@ for a,t in zip(ax,'ab'): a.set_title(f'({t})',loc='left')
 fig.tight_layout(); save(fig,'fig2_spatial')
 # map of observed change: world + Indian Ocean close-up
 cm=LinearSegmentedColormap.from_list('div',['#d92f30','#e4e4e4','#1667c9'])
-fig=plt.figure(figsize=(WD,5.9)); gs=fig.add_gridspec(2,1,height_ratios=[1,1.02],hspace=.2,top=.96,bottom=.08,left=.11,right=.9); ax=[fig.add_subplot(gs[0]),fig.add_subplot(gs[1])]
+fig=plt.figure(figsize=(WD,4.7)); gs=fig.add_gridspec(2,1,height_ratios=[1,1.02],hspace=.24,top=.955,bottom=.09,left=.11,right=.9); ax=[fig.add_subplot(gs[0]),fig.add_subplot(gs[1])]
 yy=y.clip(-1.5,1.5); order=yy.abs().sort_values().index
 for a,(x0,x1,y0,y1),k in ((ax[0],(-180,180,-58,75),0.8),(ax[1],(25,105,-5,36),2.0)):
     a.scatter(P.lon,P.lat,s=2 if k<1 else 5,color='#d0d0d0',lw=0,zorder=1)
@@ -49,7 +49,7 @@ ax[1].annotate('Hormuz',(HORMUZ[1],HORMUZ[0]),xytext=(6,8),textcoords='offset po
 for a,t in zip(ax,'ab'): a.set_title(f'({t})',loc='left')
 save(fig,'fig3_map')
 # predicted vs observed, exposed ports
-fig,ax=plt.subplots(1,3,figsize=(WD,2.8),sharey=True)
+fig,ax=plt.subplots(1,3,figsize=(WD,2.6),sharey=True)
 for a,c,t in zip(ax,['b0_S0','b1_S1','bet_S1'],['cut-off model','substitution model','change in betweenness']):
     d=pd.concat([X[c],y],axis=1,keys=['x','y']).loc[exposed].dropna()
     a.scatter(d.x.rank(pct=True)*100,d.y,s=13,color=B1,alpha=.65,edgecolor='white',lw=.3); a.axhline(0,color='#b0b0b0',lw=.8)
@@ -58,7 +58,7 @@ ax[0].set_ylabel('observed ln change\nin tanker calls')
 fig.tight_layout(w_pad=.8); save(fig,'fig4_scatter')
 # nulls
 rr=pd.read_csv(f'{W}/out/null_random_regions.csv'); NI=json.load(open(f'{W}/out/nulls_i.json'))
-fig,ax=plt.subplots(1,2,figsize=(WD,3.0))
+fig,ax=plt.subplots(1,2,figsize=(WD,2.8))
 ax[0].hist(rr.b1_exposed,bins=np.arange(-.26,.32,.04),color=GR,alpha=.85,edgecolor='white'); hz=NI['hormuz']['b1']['exposed']; ax[0].axvline(hz,color=B2,lw=2.2)
 top=ax[0].get_ylim()[1]
 for (k,yf,ha) in (('Baltic',.97,'right'),('Black Sea',.86,'right'),('Red Sea',.75,'right')):
@@ -97,7 +97,7 @@ k=mo[mo.month.isin(range(3,8))]; t=k.pivot_table(index='pid',columns='year',valu
 s=t.index[t[2021]>=50].intersection(pd.Index(list(G))); yu=np.log((t.loc[s,2022]+1)/(t.loc[s,2021]+1))
 drop=set(P.index[P.iso3.isin(['UKR','RUS'])]); ou=yu.index.difference(list(drop)); ex=ou[XU.loc[ou,'b0']<=-0.01]
 f2=lambda r: f'{(0.0 if abs(r)<0.005 else r):.2f}'
-fig,ax=plt.subplots(1,2,figsize=(WD,3.0),sharey=True)
+fig,ax=plt.subplots(1,2,figsize=(WD,2.8),sharey=True)
 for a,c,lab,tt in ((ax[0],'b0','predicted change (%)','cut-off model'),(ax[1],'b1','predicted change (%)','substitution model')):
     strong=ex[XU.loc[ex,'b0']<=-0.03]; weak=ex.difference(strong)
     a.scatter(XU.loc[weak,c]*100,yu[weak],s=13,color=GR,alpha=.7,edgecolor='white',lw=.3,label='cut 1–3%')
